@@ -20,7 +20,7 @@ pipeline {
 
         stage('Deploy') {
             steps {
-                echo 'Deploying to staging'
+                sh 'sh deploy.sh'
             }
         }
     }
