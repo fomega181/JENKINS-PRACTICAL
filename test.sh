@@ -1,7 +1,7 @@
 #!/bin/sh
 out=$(sh dist/app.sh)
 
-if [ "$out" = "Hello from Jenkins - Auto Build Test" ]; then
+if [ "$out" = "WRONG OUTPUT" ]; then
 echo "PASS"
 else
 echo "FAIL"
