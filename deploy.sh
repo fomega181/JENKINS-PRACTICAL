@@ -10,7 +10,7 @@ echo "Application copied to staging."
 
 OUTPUT=$(sh staging/app.sh)
 
-if [ "$OUTPUT" = "Hello from Jenkins" ]; then
+if [ "$OUTPUT" = "Hello from Jenkins - Auto Build Test" ]; then
     echo "Deployment successful!"
 else
     echo "Deployment failed!"
